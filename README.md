@@ -30,7 +30,7 @@ This project uses Java LinkedList to store and manage book records.
 4. Run LibraryManagementSystem.java.
 
 ## Project Author
-Zulfiqar Ali
+Zulfiqar Ali and Ashfaque Ali
 
 ## Note
 Book records are stored in memory and are cleared when the program closes.
